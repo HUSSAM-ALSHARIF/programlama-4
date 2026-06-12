@@ -1,0 +1,4 @@
+futbolcu,1,Ronaldo,AlNassr,90,80,clutch,85,88,90
+futbolcu,2,Messi,InterMiami,88,75,finisher,90,92,85
+futbolcu,3,Neymar,AlHilal,85,70,clutch,87,84,83
+futbolcu,4,Salah,Liverpool,86,78,none,82,80,88
